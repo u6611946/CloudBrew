@@ -6,8 +6,29 @@
 	objectVersion = 77;
 	objects = {
 
+/* Begin PBXBuildFile section */
+		2154E36E30361FB80058B5A5 /* Ingredient.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2154E36C30361FB80058B5A5 /* Ingredient.swift */; };
+		2154E36F30361FB80058B5A5 /* ContentView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2154E36B30361FB80058B5A5 /* ContentView.swift */; };
+		2154E37030361FB80058B5A5 /* SoundManager.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2154E36D30361FB80058B5A5 /* SoundManager.swift */; };
+		2154E37130361FB80058B5A5 /* CloudbrewApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2154E36A30361FB80058B5A5 /* CloudbrewApp.swift */; };
+		2154E37230361FB80058B5A5 /* CauldronViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2154E36930361FB80058B5A5 /* CauldronViewModel.swift */; };
+		2154E37530361FC40058B5A5 /* lose.wav in Resources */ = {isa = PBXBuildFile; fileRef = 2154E37330361FC40058B5A5 /* lose.wav */; };
+		2154E37630361FC40058B5A5 /* pop.wav in Resources */ = {isa = PBXBuildFile; fileRef = 2154E37430361FC40058B5A5 /* pop.wav */; };
+		2154E37930361FD30058B5A5 /* wrong.wav in Resources */ = {isa = PBXBuildFile; fileRef = 2154E37830361FD30058B5A5 /* wrong.wav */; };
+		2154E37A30361FD30058B5A5 /* win.wav in Resources */ = {isa = PBXBuildFile; fileRef = 2154E37730361FD30058B5A5 /* win.wav */; };
+/* End PBXBuildFile section */
+
 /* Begin PBXFileReference section */
 		2154E35B30361FA10058B5A5 /* cloudbrew.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = cloudbrew.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		2154E36930361FB80058B5A5 /* CauldronViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CauldronViewModel.swift; sourceTree = "<group>"; };
+		2154E36A30361FB80058B5A5 /* CloudbrewApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CloudbrewApp.swift; sourceTree = "<group>"; };
+		2154E36B30361FB80058B5A5 /* ContentView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ContentView.swift; sourceTree = "<group>"; };
+		2154E36C30361FB80058B5A5 /* Ingredient.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Ingredient.swift; sourceTree = "<group>"; };
+		2154E36D30361FB80058B5A5 /* SoundManager.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SoundManager.swift; sourceTree = "<group>"; };
+		2154E37330361FC40058B5A5 /* lose.wav */ = {isa = PBXFileReference; lastKnownFileType = audio.wav; path = lose.wav; sourceTree = "<group>"; };
+		2154E37430361FC40058B5A5 /* pop.wav */ = {isa = PBXFileReference; lastKnownFileType = audio.wav; path = pop.wav; sourceTree = "<group>"; };
+		2154E37730361FD30058B5A5 /* win.wav */ = {isa = PBXFileReference; lastKnownFileType = audio.wav; path = win.wav; sourceTree = "<group>"; };
+		2154E37830361FD30058B5A5 /* wrong.wav */ = {isa = PBXFileReference; lastKnownFileType = audio.wav; path = wrong.wav; sourceTree = "<group>"; };
 /* End PBXFileReference section */
 
 /* Begin PBXFileSystemSynchronizedRootGroup section */
@@ -34,6 +55,15 @@
 			children = (
 				2154E35D30361FA10058B5A5 /* cloudbrew */,
 				2154E35C30361FA10058B5A5 /* Products */,
+				2154E36930361FB80058B5A5 /* CauldronViewModel.swift */,
+				2154E36A30361FB80058B5A5 /* CloudbrewApp.swift */,
+				2154E36B30361FB80058B5A5 /* ContentView.swift */,
+				2154E36C30361FB80058B5A5 /* Ingredient.swift */,
+				2154E36D30361FB80058B5A5 /* SoundManager.swift */,
+				2154E37330361FC40058B5A5 /* lose.wav */,
+				2154E37430361FC40058B5A5 /* pop.wav */,
+				2154E37730361FD30058B5A5 /* win.wav */,
+				2154E37830361FD30058B5A5 /* wrong.wav */,
 			);
 			sourceTree = "<group>";
 		};
@@ -109,6 +139,10 @@
 			isa = PBXResourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
+				2154E37530361FC40058B5A5 /* lose.wav in Resources */,
+				2154E37630361FC40058B5A5 /* pop.wav in Resources */,
+				2154E37930361FD30058B5A5 /* wrong.wav in Resources */,
+				2154E37A30361FD30058B5A5 /* win.wav in Resources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -119,6 +153,11 @@
 			isa = PBXSourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
+				2154E36E30361FB80058B5A5 /* Ingredient.swift in Sources */,
+				2154E36F30361FB80058B5A5 /* ContentView.swift in Sources */,
+				2154E37030361FB80058B5A5 /* SoundManager.swift in Sources */,
+				2154E37130361FB80058B5A5 /* CloudbrewApp.swift in Sources */,
+				2154E37230361FB80058B5A5 /* CauldronViewModel.swift in Sources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
