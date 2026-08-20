@@ -86,7 +86,9 @@ struct ContentView: View {
 
                     if viewModel.isGameOver {
                         Button(action: { viewModel.restart() }) {
-                            Text("Try Again")
+                            // "Play Again" reads better after a win; "Try Again" fits
+                            // the loss state, where the player is retrying, not replaying.
+                            Text(viewModel.scene == .win ? "Play Again" : "Try Again")
                                 .font(.system(.body, design: .rounded).bold())
                                 .padding(.horizontal, 28)
                                 .padding(.vertical, 14)
